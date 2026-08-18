@@ -5,6 +5,8 @@ from sklearn.metrics import mean_absolute_percentage_error
 from data_loader import load_data
 from preprocessing import EXOG_COLS, build_weekly_panel
 
+import utils.transport
+import utils.session
 BASE_DIR = os.path.dirname(__file__)
 DB_PATH = os.path.join(BASE_DIR, "..", "data", "MIG_Cement_Records.db")
 MODEL_DIR = os.path.join(BASE_DIR, "..", "models")
